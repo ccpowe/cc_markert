@@ -1,0 +1,23 @@
+{
+  "name": "cc_market",
+  "description": "Local marketplace for personal plugins",
+  "owner": { "name": "ccpower" },
+  "plugins": [
+    {
+      "name": "ty-lsp",
+      "description": "Python language server (ty) for type checking and code intelligence",
+      "version": "1.0.0",
+      "author": { "name": "ccpower" },
+      "source": "./ty_lsp",
+      "category": "development",
+      "strict": false,
+      "lspServers": {
+        "ty": {
+          "command": "ty",
+          "args": ["server"],
+          "extensionToLanguage": { ".py": "python", ".pyi": "python" }
+        }
+      }
+    }
+  ]
+}

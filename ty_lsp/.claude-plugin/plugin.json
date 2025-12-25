@@ -1,0 +1,12 @@
+{
+  "name": "ty-lsp",
+  "version": "1.0.0",
+  "description": "Python language server (ty) for Claude Code",
+  "lspServers": {
+    "python": {
+      "command": "ty",
+      "args": ["server"],
+      "extensionToLanguage": { ".py": "python", ".pyi": "python" }
+    }
+  }
+}
